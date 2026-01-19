@@ -1,0 +1,6 @@
+.venv
+__pycache__/
+*.pyc
+db.squite3
+.env
+midia/
